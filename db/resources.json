@@ -1,5 +1,5 @@
 {
-"count": 2111,
+"count": 2117,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -6418,6 +6418,14 @@
         "Category": "Email"
     },
     {
+        "API": "Spare Mailbox",
+        "Description": "Disposable inboxes for signup tests, with the OTP code and magic link extracted from each email; free plan",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/apiwren-apiwren-default/api/spare-mailbox-temp-email-api",
+        "Category": "Email"
+    },
+    {
         "API": "StopMailing",
         "Description": "Temporary email addresses with a free, no-signup REST API: create, read messages, live updates (SSE)",
         "Auth": "",
@@ -7639,6 +7647,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://xchangeapi.com/",
+        "Category": "Finance"
+    },
+    {
+        "API": "Yahoo Finance Turbo",
+        "Description": "Yahoo Finance quotes, charts, fundamentals, options, screeners and earnings as JSON; free plan; not affiliated with Yahoo",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/apiwren-apiwren-default/api/yahoo-finance-turbo",
         "Category": "Finance"
     },
     {
@@ -13498,6 +13514,14 @@
         "Category": "Security"
     },
     {
+        "API": "Amazon Data",
+        "Description": "Amazon search, product details, offers, reviews and best sellers for 23 marketplaces as JSON; free plan; not affiliated with Amazon",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/apiwren-apiwren-default/api/amazon-data-api-search-product-reviews-best-sellers",
+        "Category": "Shopping"
+    },
+    {
         "API": "Asin",
         "Description": "Track Amazon products and prices across 11 marketplaces, with price history, offers and alerts",
         "Auth": "apiKey",
@@ -13562,11 +13586,27 @@
         "Category": "Shopping"
     },
     {
+        "API": "eBay Data",
+        "Description": "eBay search, item details, UPC/ISBN lookup and seller data on 14 eBay sites as JSON; free plan; not affiliated with eBay",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/apiwren-apiwren-default/api/ebay-data-api-search-item-details-seller",
+        "Category": "Shopping"
+    },
+    {
         "API": "Etsy",
         "Description": "Manage shop and interact with listings",
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://www.etsy.com/developers/documentation/getting_started/api_basics",
+        "Category": "Shopping"
+    },
+    {
+        "API": "Etsy Data",
+        "Description": "Etsy search, listings, shops and reviews as JSON without an Etsy developer account; free plan; not affiliated with Etsy",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/apiwren-apiwren-default/api/etsy-data-api-search-listings-shops-reviews",
         "Category": "Shopping"
     },
     {
@@ -13663,6 +13703,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://shopify.dev/docs/api",
+        "Category": "Shopping"
+    },
+    {
+        "API": "Shopify Stores",
+        "Description": "Search 3.5 million Shopify stores by country, niche, app, theme and revenue band; free plan; not affiliated with Shopify",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/apiwren-apiwren-default/api/shopify-stores-api-search-apps-leads-contacts",
         "Category": "Shopping"
     },
     {
