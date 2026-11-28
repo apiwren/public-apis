@@ -1003,6 +1003,7 @@
 | [SendRaven](https://sendraven.ai) | Email API for AI agents: send from your own domain, receive replies as threads, and cap or hold sends for approval per API key | `apiKey` | No |
 | [SimpleVerifier](https://simpleverifier.com) | Email verification API with a live SMTP mailbox check, catch-all grading and the mail server's reason on every result | `apiKey` | No |
 | [SMTP Senpai](https://en.mailsenpai.com/smtp-senpai/) | EU-hosted transactional email API and SMTP relay: DKIM on your domain, signed webhooks, delivery events | `apiKey` | No |
+| [Spare Mailbox](https://rapidapi.com/apiwren-apiwren-default/api/spare-mailbox-temp-email-api) | Disposable inboxes for signup tests, with the OTP code and magic link extracted from each email; free plan | `apiKey` | Yes |
 | [StopMailing](https://stopmailing.net) | Temporary email addresses with a free, no-signup REST API: create, read messages, live updates (SSE) | No | Yes |
 | [Sweego](https://learn.sweego.io/docs/api-intro) | Self-serve multichannel notification platform for transactional email, SMS, push web& mobile, chat, in-app | `apiKey` | Yes |
 | [Sweep Emails](https://sweepemails.com/) | Reliable email validation API with Free tier | `apiKey` | No |
@@ -1180,6 +1181,7 @@
 | [Valyu](https://www.valyu.ai) | Search SEC filings, company earnings, stock prices and economic data with source citations | `apiKey` | No |
 | [WallstreetBets](https://dashboard.nbshare.io/apps/reddit/api/) | WallstreetBets Stock Comments Sentiment Analysis | No | Unknown |
 | [xChangeApi](https://xchangeapi.com/) | Exchange rates & real time market data | `apiKey` | Yes |
+| [Yahoo Finance Turbo](https://rapidapi.com/apiwren-apiwren-default/api/yahoo-finance-turbo) | Yahoo Finance quotes, charts, fundamentals, options, screeners and earnings as JSON; free plan; not affiliated with Yahoo | `apiKey` | Yes |
 | [YNAB](https://api.youneedabudget.com/) | Budgeting & Planning | `OAuth` | Yes |
 | [Zoho Books](https://www.zoho.com/books/api/v3/) | Online accounting software, built for your business | `OAuth` | Unknown |
 
@@ -2026,6 +2028,7 @@
 ### Shopping
 | API | Description | Auth | CORS |
 |---|---|---|---|
+| [Amazon Data](https://rapidapi.com/apiwren-apiwren-default/api/amazon-data-api-search-product-reviews-best-sellers) | Amazon search, product details, offers, reviews and best sellers for 23 marketplaces as JSON; free plan; not affiliated with Amazon | `apiKey` | Yes |
 | [Asin](https://www.asin.dev) | Track Amazon products and prices across 11 marketplaces, with price history, offers and alerts | `apiKey` | No |
 | [Best Buy](https://bestbuyapis.github.io/api-documentation/#overview) | Products, Buying Options, Categories, Recommendations, Stores and Commerce | `apiKey` | Unknown |
 | [Canopy](https://www.canopyapi.co/) | A modern API for Amazon Data | `apiKey` | Unknown |
@@ -2034,7 +2037,9 @@
 | [Digi-Key](https://www.digikey.com/en/resources/api-solutions) | Retrieve price and inventory of electronic components as well as place orders | `OAuth` | Unknown |
 | [E-Commerce APIs](https://apyhub.com/catalog/commerce-quick-tools) | All around e-commerce APIs. Generate QR codes, product categories and thumbnails, barcodes and many more. | `apiKey` | Yes |
 | [eBay](https://developer.ebay.com/) | Sell and Buy on eBay | `OAuth` | Unknown |
+| [eBay Data](https://rapidapi.com/apiwren-apiwren-default/api/ebay-data-api-search-item-details-seller) | eBay search, item details, UPC/ISBN lookup and seller data on 14 eBay sites as JSON; free plan; not affiliated with eBay | `apiKey` | Yes |
 | [Etsy](https://www.etsy.com/developers/documentation/getting_started/api_basics) | Manage shop and interact with listings | `OAuth` | Unknown |
+| [Etsy Data](https://rapidapi.com/apiwren-apiwren-default/api/etsy-data-api-search-listings-shops-reviews) | Etsy search, listings, shops and reviews as JSON without an Etsy developer account; free plan; not affiliated with Etsy | `apiKey` | Yes |
 | [Flipkart Marketplace](https://seller.flipkart.com/api-docs/FMSAPI.html) | Product listing management, Order Fulfilment in the Flipkart Marketplace | `OAuth` | Yes |
 | [Lazada](https://open.lazada.com/doc/doc.htm) | Retrieve product ratings and seller performance metrics | `apiKey` | Unknown |
 | [Mercadolibre](https://developers.mercadolibre.cl/es_ar/api-docs-es) | Manage sales, ads, products, services and Shops | `apiKey` | Unknown |
@@ -2047,6 +2052,7 @@
 | [ScoutAPI](https://scoutapi.com) | Affordable, Swift, and Reliable Amazon Data in Real-Time | `apiKey` | Unknown |
 | [Shopee](https://open.shopee.com/documents) | Shopee's official API for integration of various services from Shopee | `apiKey` | Unknown |
 | [Shopify](https://shopify.dev/docs/api) | Manage sales channels, customers, products, and discounts for a retail business | `OAuth` | Unknown |
+| [Shopify Stores](https://rapidapi.com/apiwren-apiwren-default/api/shopify-stores-api-search-apps-leads-contacts) | Search 3.5 million Shopify stores by country, niche, app, theme and revenue band; free plan; not affiliated with Shopify | `apiKey` | Yes |
 | [ShopSavvy](https://shopsavvy.com/data) | Product lookups by barcode/UPC/EAN/ASIN with real-time pricing and price history | `apiKey` | Yes |
 | [SI5 Global](https://global.si5.com.br) | Product lookup by GTIN/EAN or name for ERP, POS and e-commerce, with brands, images and NCM/CEST when available | `apiKey` | Yes |
 | [SoldFetch](https://soldfetch.com) | eBay sold and active listings via REST and MCP; not affiliated with eBay | `apiKey` | Yes |
